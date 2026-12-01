@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-11-30T01:22:05.396501+00:00",
-  "snapshot_date": "2026-11-30",
+  "generated_at_utc": "2026-12-01T01:33:44.677383+00:00",
+  "snapshot_date": "2026-12-01",
   "coins_tracked": 15,
-  "avg_daily_price_change_pct": 1.43,
+  "avg_daily_price_change_pct": -0.14,
   "top_gainer": {
     "symbol": "ZEC",
-    "change_pct": 7.74
+    "change_pct": 5.31
   },
   "top_loser": {
     "symbol": "XMR",
-    "change_pct": -2.93
+    "change_pct": -5.0
   }
 }
