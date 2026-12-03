@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-12-02T01:33:42.817403+00:00",
-  "snapshot_date": "2026-12-02",
+  "generated_at_utc": "2026-12-03T01:35:15.498856+00:00",
+  "snapshot_date": "2026-12-03",
   "coins_tracked": 15,
-  "avg_daily_price_change_pct": 0.16,
+  "avg_daily_price_change_pct": -0.94,
   "top_gainer": {
-    "symbol": "BNB",
-    "change_pct": 2.43
+    "symbol": "TRX",
+    "change_pct": 0.82
   },
   "top_loser": {
-    "symbol": "ZEC",
-    "change_pct": -1.66
+    "symbol": "HYPE",
+    "change_pct": -4.63
   }
 }
