@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-12-04T01:38:21.469218+00:00",
-  "snapshot_date": "2026-12-04",
+  "generated_at_utc": "2026-12-05T01:20:58.901507+00:00",
+  "snapshot_date": "2026-12-05",
   "coins_tracked": 15,
-  "avg_daily_price_change_pct": -1.69,
+  "avg_daily_price_change_pct": -9.71,
   "top_gainer": {
-    "symbol": "ZEC",
-    "change_pct": 23.38
+    "symbol": "FIGR_HELOC",
+    "change_pct": 0.48
   },
   "top_loser": {
-    "symbol": "BTC",
-    "change_pct": -11.41
+    "symbol": "LINK",
+    "change_pct": -21.15
   }
 }

@@ -48,15 +48,15 @@ It updates:
 <!-- AUTO-GENERATED-SECTION:START -->
 ## Latest Automated Update
 
-![Last Update](https://img.shields.io/badge/last%20update-2026--12--04%2001%3A38%20UTC-blue)
+![Last Update](https://img.shields.io/badge/last%20update-2026--12--05%2001%3A20%20UTC-blue)
 
-- Pipeline run time: **2026-12-04 01:38 UTC**
-- Snapshot date: **2026-12-04**
+- Pipeline run time: **2026-12-05 01:20 UTC**
+- Snapshot date: **2026-12-05**
 - Coins tracked: **15**
-- Avg daily price change: **-1.69%**
+- Avg daily price change: **-9.71%**
 
-- Top gainer: **ZEC (23.38%)**
-- Top loser: **BTC (-11.41%)**
+- Top gainer: **FIGR_HELOC (0.48%)**
+- Top loser: **LINK (-21.15%)**
 
 ### Trend Charts
 
@@ -68,15 +68,15 @@ It updates:
 
 | Coin | Symbol | Price | Daily Change | Trend |
 |---|---:|---:|---:|---|
-| Bitcoin | BTC | $52,572.0000 | -11.41% | Bearish |
-| Ethereum | ETH | $1,601.1800 | -3.61% | Bearish |
-| Tether | USDT | $0.9986 | -0.04% | Sideways |
-| USDC | USDC | $0.9991 | -0.04% | Sideways |
-| BNB | BNB | $519.0600 | -7.54% | Bearish |
-| XRP | XRP | $0.8594 | -7.59% | Bearish |
-| Solana | SOL | $68.8500 | -3.22% | Bearish |
-| Figure Heloc | FIGR_HELOC | $1.0370 | -1.71% | Bearish |
-| TRON | TRX | $0.2821 | -3.12% | Bearish |
-| Zcash | ZEC | $954.7000 | 23.38% | Bullish |
+| Bitcoin | BTC | $44,447.0000 | -15.45% | Bearish |
+| Tether | USDT | $0.9989 | 0.02% | Sideways |
+| Ethereum | ETH | $1,389.7800 | -13.20% | Bearish |
+| USDC | USDC | $0.9995 | 0.04% | Sideways |
+| BNB | BNB | $428.0600 | -17.53% | Bearish |
+| XRP | XRP | $0.7233 | -15.84% | Bearish |
+| Solana | SOL | $56.2700 | -18.27% | Bearish |
+| Figure Heloc | FIGR_HELOC | $1.0420 | 0.48% | Sideways |
+| TRON | TRX | $0.2659 | -5.74% | Bearish |
+| Zcash | ZEC | $867.4700 | -9.14% | Bearish |
 
 <!-- AUTO-GENERATED-SECTION:END -->
