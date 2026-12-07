@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-12-06T01:20:11.802124+00:00",
-  "snapshot_date": "2026-12-06",
+  "generated_at_utc": "2026-12-07T01:21:43.329261+00:00",
+  "snapshot_date": "2026-12-07",
   "coins_tracked": 15,
-  "avg_daily_price_change_pct": -0.7,
+  "avg_daily_price_change_pct": 2.76,
   "top_gainer": {
-    "symbol": "SOL",
-    "change_pct": 2.79
+    "symbol": "DOGE",
+    "change_pct": 9.21
   },
   "top_loser": {
-    "symbol": "TRX",
-    "change_pct": -3.99
+    "symbol": "FIGR_HELOC",
+    "change_pct": -4.04
   }
 }
