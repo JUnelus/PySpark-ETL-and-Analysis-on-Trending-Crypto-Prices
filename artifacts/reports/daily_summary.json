@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-12-09T01:20:29.642687+00:00",
-  "snapshot_date": "2026-12-09",
+  "generated_at_utc": "2026-12-10T01:28:51.472969+00:00",
+  "snapshot_date": "2026-12-10",
   "coins_tracked": 15,
-  "avg_daily_price_change_pct": 1.46,
+  "avg_daily_price_change_pct": 1.76,
   "top_gainer": {
-    "symbol": "XMR",
-    "change_pct": 7.18
+    "symbol": "HYPE",
+    "change_pct": 6.65
   },
   "top_loser": {
-    "symbol": "ETH",
-    "change_pct": -0.56
+    "symbol": "FIGR_HELOC",
+    "change_pct": -1.79
   }
 }
