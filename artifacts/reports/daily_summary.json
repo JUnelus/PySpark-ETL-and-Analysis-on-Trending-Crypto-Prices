@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-12-12T01:26:05.681924+00:00",
-  "snapshot_date": "2026-12-12",
+  "generated_at_utc": "2026-12-13T01:27:48.250517+00:00",
+  "snapshot_date": "2026-12-13",
   "coins_tracked": 15,
-  "avg_daily_price_change_pct": -0.15,
+  "avg_daily_price_change_pct": 0.61,
   "top_gainer": {
-    "symbol": "FIGR_HELOC",
-    "change_pct": 4.59
+    "symbol": "LEO",
+    "change_pct": 2.05
   },
   "top_loser": {
-    "symbol": "ZEC",
-    "change_pct": -4.06
+    "symbol": "HYPE",
+    "change_pct": -0.88
   }
 }
