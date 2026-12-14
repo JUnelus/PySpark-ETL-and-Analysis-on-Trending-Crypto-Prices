@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-12-13T01:27:48.250517+00:00",
-  "snapshot_date": "2026-12-13",
+  "generated_at_utc": "2026-12-14T01:30:24.347123+00:00",
+  "snapshot_date": "2026-12-14",
   "coins_tracked": 15,
-  "avg_daily_price_change_pct": 0.61,
+  "avg_daily_price_change_pct": 0.79,
   "top_gainer": {
-    "symbol": "LEO",
-    "change_pct": 2.05
+    "symbol": "XMR",
+    "change_pct": 4.0
   },
   "top_loser": {
-    "symbol": "HYPE",
-    "change_pct": -0.88
+    "symbol": "BNB",
+    "change_pct": -0.46
   }
 }

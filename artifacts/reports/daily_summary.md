@@ -1,8 +1,8 @@
 # Daily Trend Summary
 
-- Generated at (UTC): 2026-12-13T01:27:48.250517+00:00
-- Snapshot date: 2026-12-13
+- Generated at (UTC): 2026-12-14T01:30:24.347123+00:00
+- Snapshot date: 2026-12-14
 - Coins tracked: 15
-- Average daily price change: 0.61%
-- Top gainer: LEO (2.05%)
-- Top loser: HYPE (-0.88%)
+- Average daily price change: 0.79%
+- Top gainer: XMR (4.0%)
+- Top loser: BNB (-0.46%)
