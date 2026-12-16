@@ -1,8 +1,8 @@
 # Daily Trend Summary
 
-- Generated at (UTC): 2026-12-15T01:26:10.382540+00:00
-- Snapshot date: 2026-12-15
+- Generated at (UTC): 2026-12-16T01:19:38.287471+00:00
+- Snapshot date: 2026-12-16
 - Coins tracked: 15
-- Average daily price change: -3.25%
-- Top gainer: TRX (0.56%)
-- Top loser: ZEC (-12.33%)
+- Average daily price change: -0.46%
+- Top gainer: FIGR_HELOC (3.99%)
+- Top loser: DOGE (-2.9%)
