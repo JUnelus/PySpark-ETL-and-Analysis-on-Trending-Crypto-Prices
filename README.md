@@ -48,15 +48,15 @@ It updates:
 <!-- AUTO-GENERATED-SECTION:START -->
 ## Latest Automated Update
 
-![Last Update](https://img.shields.io/badge/last%20update-2026--12--21%2001%3A25%20UTC-blue)
+![Last Update](https://img.shields.io/badge/last%20update-2026--12--22%2001%3A20%20UTC-blue)
 
-- Pipeline run time: **2026-12-21 01:25 UTC**
-- Snapshot date: **2026-12-21**
+- Pipeline run time: **2026-12-22 01:20 UTC**
+- Snapshot date: **2026-12-22**
 - Coins tracked: **15**
-- Avg daily price change: **-1.47%**
+- Avg daily price change: **-1.88%**
 
-- Top gainer: **FIGR_HELOC (0.94%)**
-- Top loser: **DOGE (-3.81%)**
+- Top gainer: **XMR (0.75%)**
+- Top loser: **ZEC (-7.28%)**
 
 ### Trend Charts
 
@@ -68,15 +68,15 @@ It updates:
 
 | Coin | Symbol | Price | Daily Change | Trend |
 |---|---:|---:|---:|---|
-| Bitcoin | BTC | $45,829.0000 | -2.40% | Bearish |
-| Ethereum | ETH | $1,513.8900 | -3.11% | Bearish |
-| Tether | USDT | $0.9996 | 0.02% | Sideways |
-| USDC | USDC | $0.9998 | 0.01% | Sideways |
-| BNB | BNB | $446.1100 | -1.44% | Bearish |
-| XRP | XRP | $0.7672 | -2.80% | Bearish |
-| Solana | SOL | $58.6200 | -2.56% | Bearish |
-| Figure Heloc | FIGR_HELOC | $1.0750 | 0.94% | Sideways |
-| TRON | TRX | $0.2794 | -1.26% | Bearish |
-| Hyperliquid | HYPE | $66.3000 | -0.66% | Sideways |
+| Bitcoin | BTC | $44,896.0000 | -2.04% | Bearish |
+| Ethereum | ETH | $1,480.2400 | -2.22% | Bearish |
+| Tether | USDT | $0.9993 | -0.03% | Sideways |
+| USDC | USDC | $0.9997 | 0.00% | Sideways |
+| BNB | BNB | $440.0200 | -1.37% | Bearish |
+| XRP | XRP | $0.7499 | -2.25% | Bearish |
+| Solana | SOL | $57.5800 | -1.77% | Bearish |
+| Figure Heloc | FIGR_HELOC | $1.0010 | -6.88% | Bearish |
+| TRON | TRX | $0.2769 | -0.88% | Sideways |
+| Hyperliquid | HYPE | $64.4200 | -2.84% | Bearish |
 
 <!-- AUTO-GENERATED-SECTION:END -->
