@@ -1,8 +1,8 @@
 # Daily Trend Summary
 
-- Generated at (UTC): 2026-12-23T01:20:08.574827+00:00
-- Snapshot date: 2026-12-23
+- Generated at (UTC): 2026-12-24T01:20:25.865132+00:00
+- Snapshot date: 2026-12-24
 - Coins tracked: 15
-- Average daily price change: 3.9%
-- Top gainer: ZEC (24.8%)
-- Top loser: XMR (-0.51%)
+- Average daily price change: -0.47%
+- Top gainer: HYPE (1.4%)
+- Top loser: ZEC (-6.87%)
